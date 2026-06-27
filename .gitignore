@@ -1,0 +1,36 @@
+# --- Secrets (NE JAMAIS COMMITER) ---
+.env
+credentials.json
+token_*.json
+*.key
+*.pem
+
+# --- Environnements virtuels Python ---
+.venv/
+venv/
+env/
+ENV/
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# --- Cache Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Outils / IDE ---
+.idea/
+.vscode/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# --- Systeme ---
+.DS_Store
+Thumbs.db

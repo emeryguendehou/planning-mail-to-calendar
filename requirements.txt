@@ -1,0 +1,15 @@
+# Dependances de l'agent Planning e-mail -> Google Calendar.
+# Versions epinglees sur celles validees en developpement.
+
+python-dotenv==1.1.1
+pytz==2025.2
+pydantic==2.12.0
+
+# APIs Google
+google-api-python-client==2.184.0
+google-auth==2.41.1
+google-auth-oauthlib==1.2.2
+
+# Extraction structuree via LLM
+langchain==0.3.27
+langchain-mistralai==0.2.12
